@@ -30,10 +30,10 @@ const Login = () => {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-100">
-      <div className="bg-white w-full max-w-sm p-6 rounded-xl shadow">
+    <div className="min-h-screen flex items-center justify-center bg-slate-900">
+      <div className="bg-slate-800 w-full max-w-sm p-6 rounded-xl shadow border border-slate-700">
 
-        <h2 className="text-2xl font-semibold text-center mb-6">
+        <h2 className="text-2xl font-semibold text-center mb-6 text-slate-100">
           Login
         </h2>
 
@@ -58,9 +58,9 @@ const Login = () => {
           </button>
         </form>
 
-        <p className="text-sm text-center mt-4 text-gray-600">
+        <p className="text-sm text-center mt-4 text-slate-400">
           Don't have an account?{" "}
-          <NavLink to="/signup" className="text-violet-600 hover:underline">
+          <NavLink to="/signup" className="text-violet-400 hover:underline">
             Create one
           </NavLink>
         </p>

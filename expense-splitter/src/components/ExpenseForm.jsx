@@ -49,20 +49,20 @@ const ExpenseForm = ({ setExpenses, groupId, members, onClose }) => {
   };
 
   return (
-    <div className="fixed inset-0 bg-black/40 flex items-center justify-center z-50 ">
-      <div className="bg-white w-full max-w-lg rounded-xl shadow-lg p-2 relative">
+    <div className="fixed inset-0 bg-black/60 flex items-center justify-center z-50 ">
+      <div className="bg-slate-900 w-full max-w-lg rounded-xl shadow-lg p-4 relative border border-slate-700">
         <button
           onClick={onClose}
-          className="absolute top-3 right-3 text-gray-500 hover:text-black"
+          className="absolute top-3 right-3 text-slate-400 hover:text-white"
         >
           ✕
         </button>
 
-        <h3 className="text-xl font-semibold mb-4">Add Expense</h3>
+        <h3 className="text-xl font-semibold mb-4 text-slate-100">Add Expense</h3>
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <div>
-            <label className="block text-sm font-medium">Amount</label>
+            <label className="block text-sm font-medium text-slate-300">Amount</label>
             <input
               type="number"
               value={amount}
@@ -73,7 +73,7 @@ const ExpenseForm = ({ setExpenses, groupId, members, onClose }) => {
           </div>
 
           <div>
-            <label className="block text-sm font-medium">Paid By</label>
+            <label className="block text-sm font-medium text-slate-300">Paid By</label>
             <select
               value={paidBy}
               onChange={e => setPaidBy(e.target.value)}
@@ -89,10 +89,10 @@ const ExpenseForm = ({ setExpenses, groupId, members, onClose }) => {
           </div>
 
           <div>
-            <label className="block text-sm font-medium mb-1">Split Among</label>
-            <div className="max-h-28 overflow-y-auto border rounded p-2 space-y-1">
+            <label className="block text-sm font-medium mb-1 text-slate-300">Split Among</label>
+            <div className="max-h-28 overflow-y-auto border border-slate-700 rounded p-2 space-y-1 bg-slate-800">
               {members.map(m => (
-                <label key={m.userId._id} className="flex items-center gap-2">
+                <label key={m.userId._id} className="flex items-center gap-2 text-slate-200">
                   <input
                     type="checkbox"
                     checked={splitAmong.includes(m.userId._id)}
@@ -105,7 +105,7 @@ const ExpenseForm = ({ setExpenses, groupId, members, onClose }) => {
           </div>
 
           <div>
-            <label className="block text-sm font-medium">Category</label>
+            <label className="block text-sm font-medium text-slate-300">Category</label>
             <select
               value={category}
               onChange={e => setCategory(e.target.value)}
@@ -121,7 +121,7 @@ const ExpenseForm = ({ setExpenses, groupId, members, onClose }) => {
           </div>
 
           <div>
-            <label className="block text-sm font-medium">Date</label>
+            <label className="block text-sm font-medium text-slate-300">Date</label>
             <input
               type="date"
               value={date}
@@ -131,7 +131,7 @@ const ExpenseForm = ({ setExpenses, groupId, members, onClose }) => {
           </div>
 
           <div>
-            <label className="block text-sm font-medium">Description</label>
+            <label className="block text-sm font-medium text-slate-300">Description</label>
             <input
               type="text"
               value={description}
@@ -145,14 +145,14 @@ const ExpenseForm = ({ setExpenses, groupId, members, onClose }) => {
             <button
               type="button"
               onClick={onClose}
-              className="px-4 py-2 rounded bg-gray-200"
+              className="px-4 py-2 rounded bg-slate-700 text-slate-200 hover:bg-slate-600 transition"
             >
               Cancel
             </button>
 
             <button
               type="submit"
-              className="px-4 py-2 rounded bg-purple-600 text-white"
+              className="px-4 py-2 rounded bg-violet-600 hover:bg-violet-700 text-white transition"
             >
               Add Expense
             </button>
@@ -165,3 +165,4 @@ const ExpenseForm = ({ setExpenses, groupId, members, onClose }) => {
 };
 
 export default ExpenseForm;
+

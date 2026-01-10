@@ -40,26 +40,37 @@ const AddMember = ({ groupId , setMembers}) => {
     setUsers([]);
   };
 
+  
   return (
-<>
-  <input className="input mb-2" placeholder="Search user" value={query} onChange={e => setQuery(e.target.value)}/>
+  <>
+    <input
+      className="input mb-3"
+      placeholder="Search user"
+      value={query}
+      onChange={e => setQuery(e.target.value)}
+    />
 
-  <div className="space-y-2">
-    {users.map(user => (
-      <div
-        key={user._id}
-        className="flex justify-between items-center bg-gray-50 p-2 rounded-md"
-      >
-        <span>{user.name}</span>
-        <button onClick={() => addMember(user._id)} className="button">
-          Add
-        </button>
-      </div>
-    ))}
-  </div>
-</>
+    <div className="space-y-2">
+      {users.map(user => (
+        <div key={user._id}
+          className="flex justify-between items-center
+                     bg-slate-800 border border-slate-700
+                     p-2 rounded-md"
+        >
+          <span className="text-slate-100">{user.name}</span>
 
-  );
+          <button onClick={() => addMember(user._id)}
+            className="px-3 py-1 rounded-md bg-violet-600 hover:bg-violet-700
+                       text-white text-sm transition"
+          >
+            Add
+          </button>
+        </div>
+      ))}
+    </div>
+  </>
+);
+
 };
 
 export default AddMember;

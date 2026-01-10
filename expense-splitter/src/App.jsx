@@ -14,7 +14,7 @@ import InsightsDashboard from './components/InsightsDashboard';
 function App() {
   return (
     <>
-    <div className="min-h-screen bg-violet-200">
+    <div className="min-h-screen bg-slate-900">
     <Routes>
       <Route path="/login" element={<Login />} />
       <Route path="/signup" element={<Signup />} />
